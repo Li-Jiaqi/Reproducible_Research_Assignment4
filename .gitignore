@@ -205,3 +205,13 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+
+raw_data/
+*.mp4
+*.avi
+*.stl
+*.step
+*.zip
+*.mat
+*.h5
